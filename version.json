@@ -1,0 +1,11 @@
+{
+    "version":  "v2026.12.29.172138",
+    "publishedAtUtc":  "2026-12-29T14:21:46.9849544Z",
+    "exeSha256":  "82606C022CE93603958B1C5531E99EFF8BE0F5B76CC9EFD45E5B8B51846811CB",
+    "exeSize":  51863077,
+    "answersSha256":  "14176F020BF463040526AB2B2198856B086C2E5328131117EFCB2F2D4B158C87",
+    "answerCount":  462,
+    "exeUrl":  "https://github.com/chtszgzl/sinav-surum/releases/latest/download/sinav.exe",
+    "termuxVersion":  "v2026.12.29.172138",
+    "termuxSha256":  "A906A7AF24B176E468BD9E03783BFA3C4FCD70FB78AD3E830FD680623F36CE0A"
+}
