@@ -1,0 +1,48 @@
+#!/data/data/com.termux/files/usr/bin/bash
+# Eksik paketleri ve programi kurar, sonra programi acar. Tekrar calistirmak zararsizdir.
+# --yalniz-paket : yalnizca eksik paketleri kurar (baslat_termux.sh kullanir)
+HOME_DIR="${HOME:-/data/data/com.termux/files/home}"
+TARGET_DIR="$HOME_DIR/sinavmasatermux"
+PACKAGE_URL="https://github.com/chtszgzl/sinav-surum/releases/latest/download/sinav_termux.zip"
+
+fail() {
+    echo ""
+    echo "[HATA] $1"
+    echo "       Internet baglantinizi kontrol edip ayni komutu yeniden girin."
+    exit 1
+}
+
+packages_ready() {
+    command -v python3 >/dev/null 2>&1 || return 1
+    command -v chromium-browser >/dev/null 2>&1 || command -v chromium >/dev/null 2>&1
+}
+
+install_packages() {
+    echo "[*] Python ve Chromium kuruluyor. Ilk kurulum uzun surebilir, Termux'u kapatmayin..."
+    pkg update -y
+    apt-get -y -o Dpkg::Options::=--force-confold full-upgrade
+    apt-get -y -o Dpkg::Options::=--force-confold install x11-repo
+    pkg update -y
+    apt-get -y -o Dpkg::Options::=--force-confold install curl python chromium
+    packages_ready
+}
+
+packages_ready || install_packages || fail "Python veya Chromium kurulamadi."
+[ "$1" = "--yalniz-paket" ] && exit 0
+
+mkdir -p "$TARGET_DIR" && cd "$TARGET_DIR" || fail "Program klasoru acilamadi."
+
+# "sinav" komutunu bilmeyen eski kopyalar da yenilenir (ises.json, ayarlar ve sorular pakette yoktur)
+if [ ! -s sinav.py ] || [ ! -s trainings_runner.py ] || ! grep -qs 'bin/sinav' baslat_termux.sh; then
+    echo "[*] Program indiriliyor..."
+    curl -fsSL "$PACKAGE_URL" -o paket.zip && python3 -m zipfile -e paket.zip . || fail "Program indirilemedi."
+fi
+
+# Telefonda arka plandaki sekmelerde video oynamayabildigi icin tek sekmeyle basla (Ayarlar'dan degisir)
+[ -f ayarlar.json ] || echo '{"maks_sekme": 1}' > ayarlar.json
+
+if ! grep -qs '"soru"' sinav_cevaplari.json; then
+    python3 sinav.py --update
+fi
+
+exec bash baslat_termux.sh
