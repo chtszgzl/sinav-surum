@@ -1,15 +1,14 @@
 {
-    "version":  "v2027.01.01.000114",
-    "publishedAtUtc":  "2026-12-31T21:01:17.5863355Z",
-    "exeSha256":  "8EBB2DF1000A4D5A02A71AB8F005196FF5390F28F5ABF169B6B3273CE527994B",
-    "exeSize":  51885529,
-    "answersSha256":  "8B5E4E37F6A3C056796D7D2C55AA8DBEAB06030209E769AD385B9EBA3DE56CA0",
+    "version":  "v2027.01.01.001241",
+    "publishedAtUtc":  "2026-12-31T21:12:45.0805413Z",
+    "exeSha256":  "876F30DF0028E97A6D4B913B44C3A8363D965ED75C63D29F3BAF77A560DD4998",
+    "exeSize":  51883033,
+    "answersSha256":  "31B5051210FC28DFDE29BC19DED21559B3A55F8003B01550EA6FAF1713813FFB",
     "answerCount":  523,
     "exeUrl":  "https://github.com/chtszgzl/sinav-surum/releases/latest/download/sinav.exe",
     "notes":  [
-                  "Güncelleme kontrol edilemezse veya yüklenemezse program artık açılmıyor; açılışta internet gerekir.",
-                  "Yetkilinin Cihazlar penceresine \"Cihazı sil\" düğmesi eklendi; silinen cihaz GitHub\u0027dan da silinir."
+                  "Program içi temizlik: kullanılmayan kodlar kaldırıldı. Çalışma şekli değişmedi."
               ],
-    "termuxVersion":  "v2027.01.01.000114",
-    "termuxSha256":  "D2494AFDF0223DC83F19F67BDC390AA2EB259A50649729D2967DF759081DAF42"
+    "termuxVersion":  "v2027.01.01.001241",
+    "termuxSha256":  "0852AC5E39EB148F9698434D08A30272E054A5E702125DBA4384A467702D9052"
 }
