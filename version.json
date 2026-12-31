@@ -1,15 +1,14 @@
 {
-    "version":  "v2026.12.31.232530",
-    "publishedAtUtc":  "2026-12-31T20:25:33.2302639Z",
-    "exeSha256":  "282AB161E0E3E10EE938644E63B4D16862D208A985E2BEE332F2620303FB6418",
-    "exeSize":  51882653,
-    "answersSha256":  "04BFB59027443FFCDEB48A49BB1C694E4B545476820C8662940B41AF02596469",
+    "version":  "v2026.12.31.233149",
+    "publishedAtUtc":  "2026-12-31T20:31:52.8767589Z",
+    "exeSha256":  "0047CD38E6BF042B1BBA25FFFD6FAADCC87888846AD307EC20C30F01A508D223",
+    "exeSize":  51885073,
+    "answersSha256":  "1CFF7354789141953EF0CA9B23AF73CE1AACAD51A01C19882B9799F9C381C774",
     "answerCount":  523,
     "exeUrl":  "https://github.com/chtszgzl/sinav-surum/releases/latest/download/sinav.exe",
     "notes":  [
-                  "Kod girilmeden programın içi ve sorular artık hiç görünmüyor.",
-                  "Aynı ağdaki birden çok bilgisayarda verilen kod gecikmeden tanınıyor."
+                  "Gizlilik güçlendirildi: cihaz bilgileri artık internete gönderilmiyor. Verilen kodlar geçerli kalır."
               ],
-    "termuxVersion":  "v2026.12.31.232530",
-    "termuxSha256":  "781B3C1D22F1CDB0F4E965E0836C4EAA8088A37DA77FB77600331522A55A56D2"
+    "termuxVersion":  "v2026.12.31.233149",
+    "termuxSha256":  "11A56C7F065A22BE7706BB491B59CDDAC3C9B74D057F652880C3F91D01BBE5AB"
 }
