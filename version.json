@@ -1,14 +1,14 @@
 {
-    "version":  "v2027.01.01.001241",
-    "publishedAtUtc":  "2026-12-31T21:12:45.0805413Z",
-    "exeSha256":  "876F30DF0028E97A6D4B913B44C3A8363D965ED75C63D29F3BAF77A560DD4998",
-    "exeSize":  51883033,
-    "answersSha256":  "31B5051210FC28DFDE29BC19DED21559B3A55F8003B01550EA6FAF1713813FFB",
+    "version":  "v2027.01.01.004056",
+    "publishedAtUtc":  "2026-12-31T21:40:59.7879811Z",
+    "exeSha256":  "72DFB8690D5BB993CD9F5052AE4549649FBC55DC3124462806AEF4B49AAA2B74",
+    "exeSize":  51883161,
+    "answersSha256":  "9B3CE09FE4AB50CD29A1C66747BBAD50F80FD71F5BAC67016DE367562477E8F4",
     "answerCount":  523,
     "exeUrl":  "https://github.com/chtszgzl/sinav-surum/releases/latest/download/sinav.exe",
     "notes":  [
-                  "Program içi temizlik: kullanılmayan kodlar kaldırıldı. Çalışma şekli değişmedi."
+                  "Yetkili artık telefondan da kod verip cihaz silebilir (Termux). Telefondan silinen cihaz bilgisayarda da listeden kalkar."
               ],
-    "termuxVersion":  "v2027.01.01.001241",
-    "termuxSha256":  "0852AC5E39EB148F9698434D08A30272E054A5E702125DBA4384A467702D9052"
+    "termuxVersion":  "v2027.01.01.004056",
+    "termuxSha256":  "CD6280C9A892CB87B3ACC33FF4B53B916DF7E0AB90BB94EE970387B3B73EC87D"
 }
