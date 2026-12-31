@@ -1,15 +1,15 @@
 {
-    "version":  "v2026.12.31.230755",
-    "publishedAtUtc":  "2026-12-31T20:07:58.1248622Z",
-    "exeSha256":  "229E18E47CB71FB4432031D3CD6E3E7DEF6629A83EFD16FC90B9580FC7BBC9B5",
-    "exeSize":  51881893,
-    "answersSha256":  "EB976FDBFA3F4492E3E234A90C2343C9B702A2A631CC71DC0EEC27EE219437AA",
+    "version":  "v2026.12.31.232530",
+    "publishedAtUtc":  "2026-12-31T20:25:33.2302639Z",
+    "exeSha256":  "282AB161E0E3E10EE938644E63B4D16862D208A985E2BEE332F2620303FB6418",
+    "exeSize":  51882653,
+    "answersSha256":  "04BFB59027443FFCDEB48A49BB1C694E4B545476820C8662940B41AF02596469",
     "answerCount":  523,
     "exeUrl":  "https://github.com/chtszgzl/sinav-surum/releases/latest/download/sinav.exe",
     "notes":  [
-                  "Uygulama artık yetkilinin verdiği kodla açılıyor: cihaz numaranızı yetkiliye gönderin, verdiği kodu bir kez yazın.",
-                  "Cihazlar ve Yayınla düğmeleri yalnızca yetkilinin bilgisayarında görünür."
+                  "Kod girilmeden programın içi ve sorular artık hiç görünmüyor.",
+                  "Aynı ağdaki birden çok bilgisayarda verilen kod gecikmeden tanınıyor."
               ],
-    "termuxVersion":  "v2026.12.31.230755",
-    "termuxSha256":  "82552E192E7AA2B7163E990057FAAA7CFC9065C758504A30ABA6979E93B1D260"
+    "termuxVersion":  "v2026.12.31.232530",
+    "termuxSha256":  "781B3C1D22F1CDB0F4E965E0836C4EAA8088A37DA77FB77600331522A55A56D2"
 }
