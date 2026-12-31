@@ -1,17 +1,14 @@
 {
-    "version":  "v2026.12.31.224941",
-    "publishedAtUtc":  "2026-12-31T19:49:44.7321362Z",
-    "exeSha256":  "F677526129C0D9D7595692170A6E7A3B4368C49C36BAF988988E33B976DA779E",
-    "exeSize":  51871949,
-    "answersSha256":  "847A47F36E8B504950E5FD078FD1D8987CECE70214A1D58C9DA287227A7654F2",
+    "version":  "v2026.12.31.225653",
+    "publishedAtUtc":  "2026-12-31T19:56:56.2881287Z",
+    "exeSha256":  "4D8A763E977785EDDFCCB11B24FC260F5D3ABF3D5A885BA3F28E8C6CDD3A04BF",
+    "exeSize":  51880256,
+    "answersSha256":  "EFC5A1C2ACDC40CDFC9E87D1C096C055640F34490FC14CFBB690BCD18967056B",
     "answerCount":  523,
     "exeUrl":  "https://github.com/chtszgzl/sinav-surum/releases/latest/download/sinav.exe",
     "notes":  [
-                  "Güncellemeler artık zorunlu ve pencerede neyin değiştiği yazıyor.",
-                  "Yeni sorular GitHub\u0027dan kendiliğinden alınıyor; Güncelle\u0027ye basmak gerekmiyor.",
-                  "GitHub girişi olan bilgisayarda kaydedilen cevaplar GitHub\u0027daki soru bankasına da ekleniyor.",
-                  "51 yeni soru-cevap eklendi."
+                  "Program artık yalnızca izin verilen cihazlarda açılıyor. Programı zaten kullanan cihazlar etkilenmez."
               ],
-    "termuxVersion":  "v2026.12.31.224941",
-    "termuxSha256":  "21F01F7C33C7418FAFF5F706DF6498BCC234484F3E7D654501DA3B3F72324F87"
+    "termuxVersion":  "v2026.12.31.225653",
+    "termuxSha256":  "12131B7D2ED03CBD625CD55E87078ACA3E70DCCD74BB8CB4DEE03B96F42B8FF3"
 }
