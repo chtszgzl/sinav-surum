@@ -1,14 +1,15 @@
 {
-    "version":  "v2026.12.31.233149",
-    "publishedAtUtc":  "2026-12-31T20:31:52.8767589Z",
-    "exeSha256":  "0047CD38E6BF042B1BBA25FFFD6FAADCC87888846AD307EC20C30F01A508D223",
-    "exeSize":  51885073,
-    "answersSha256":  "1CFF7354789141953EF0CA9B23AF73CE1AACAD51A01C19882B9799F9C381C774",
+    "version":  "v2027.01.01.000037",
+    "publishedAtUtc":  "2026-12-31T21:00:41.3811538Z",
+    "exeSha256":  "C968523BAC3AE4204530EA7054614774B2A8DC5C493E05EA24706B782571799B",
+    "exeSize":  51885531,
+    "answersSha256":  "A37BF9A9D488B4FC1C8D8C78FB9312A21F37931FED1E4E5C463B19D2C36E08B7",
     "answerCount":  523,
     "exeUrl":  "https://github.com/chtszgzl/sinav-surum/releases/latest/download/sinav.exe",
     "notes":  [
-                  "Gizlilik güçlendirildi: cihaz bilgileri artık internete gönderilmiyor. Verilen kodlar geçerli kalır."
+                  "Güncelleme kontrol edilemezse veya yüklenemezse program artık açılmıyor; açılışta internet gerekir.",
+                  "Yetkilinin Cihazlar penceresine \"Cihazı sil\" düğmesi eklendi; silinen cihaz GitHub\u0027dan da silinir."
               ],
-    "termuxVersion":  "v2026.12.31.233149",
-    "termuxSha256":  "11A56C7F065A22BE7706BB491B59CDDAC3C9B74D057F652880C3F91D01BBE5AB"
+    "termuxVersion":  "v2027.01.01.000037",
+    "termuxSha256":  "6975D061058307B22D3586C015DF70208E2073FCB13E2880F9E026F747967155"
 }
